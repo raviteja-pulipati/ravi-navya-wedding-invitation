@@ -573,9 +573,17 @@ img {
     grid-template-columns: 1fr;
   }
 
+  .image-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
   .image-strip {
     grid-template-columns: 1fr;
   }
+}
+
+#livestreamLink {
+  font-family: "Marcellus", "Cormorant Garamond", "Palatino Linotype", serif;
 }
 
 @media (max-width: 560px) {
