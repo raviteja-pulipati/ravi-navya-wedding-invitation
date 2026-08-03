@@ -1,0 +1,31 @@
+window.invitationConfig = {
+  coupleNames: "Ravi & Navya",
+  heroTitle: "Ravi & Navya",
+  heroSubtitle: "You are warmly invited to celebrate",
+  heroMessage:
+    "With hearts full of joy, we invite you to join us as we begin this beautiful chapter together.",
+  heroDateLabel: "Monday • 23 August 2026 • Achampet",
+  countdownHeading: "The Big Day is Almost Here",
+  eventDate: "2026-08-23T20:30",
+  location: "Achampet",
+  haldiTitle: "Haldhi",
+  haldiTime: "16 August 2026 • 9:00 AM",
+  oduguTitle: "Odugu",
+  oduguTime: "19 August 2026 • 6:00 PM",
+  weddingTitle: "Wedding",
+  weddingTime: "23 August 2026 • Muhurtham 8:30 PM",
+  receptionTitle: "Reception",
+  receptionTime: "25 August 2026 • 7:00 PM",
+  livestreamUrl: "https://www.youtube.com/",
+  locations: {
+    haldi: "Vijayawada",
+    odugu: "Achampet",
+    wedding: "Achampet",
+    reception: "Vijayawada",
+  },
+  mapLinks: {
+    haldi: "https://maps.app.goo.gl/NsVFhYiMCuYXehbm7?g_st=ic",
+    wedding: "https://maps.app.goo.gl/ZDNLxFEJRmZf1Jtr9?g_st=ic",
+    reception: "https://maps.app.goo.gl/Fzxi7fpX2j4b1Cvx6?g_st=ic",
+  },
+};
