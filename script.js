@@ -31,7 +31,7 @@ function renderPage() {
   document.getElementById("heroSubtitle").textContent =
     config.heroSubtitle || "You are warmly invited to celebrate";
   document.getElementById("heroTitle").textContent =
-    config.heroTitle || config.coupleNames || "Ravi & Ananya";
+    config.heroTitle || config.coupleNames || "Ravi & Navya";
   document.getElementById("heroDate").textContent =
     config.heroDateLabel ||
     `${formatWeekday(eventDate)} • ${formatDate(eventDate)} • ${location}`;
