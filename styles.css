@@ -116,6 +116,51 @@ img {
   box-shadow: 0 24px 50px rgba(0, 0, 0, 0.24);
 }
 
+.gallery-image {
+  position: relative;
+  min-height: 50vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+}
+
+.image-gallery-image {
+  position: relative;
+  min-height: 40vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+}
+
+#gallery-image-1 {
+  background: url("images/2.jpeg") center 20% / cover;
+}
+
+#gallery-image-2 {
+  background: url("images/3.jpeg") center 20% / cover;
+}
+
+#gallery-image-3 {
+  filter: grayscale(100%);
+  background: url("images/10.jpeg") center 20% / cover;
+}
+
+#image-gallery-image-1 {
+  background: url("images/9.jpeg") center 70% / cover;
+}
+
+#image-gallery-image-2 {
+  background: url("images/8.jpeg") center 10% / cover;
+}
+
+#image-gallery-image-3 {
+  background: url("images/7.jpeg") center 28% / cover;
+}
+
+#image-gallery-image-4 {
+  background: url("images/6.jpeg") center 70% / cover;
+}
+
 .eyebrow,
 .section-label {
   letter-spacing: 0.35em;
@@ -391,11 +436,21 @@ img {
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin-top: 1.8rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  gap: 2rem;
 }
 
-.gallery-card {
+.image-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-left: 2rem;
+  margin-right: 2rem;
+  gap: 2rem;
+}
+
+.gallery-card,
+.image-gallery-card {
   overflow: hidden;
   border-radius: 22px;
   box-shadow: var(--shadow);
@@ -404,6 +459,7 @@ img {
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.1);
 }
 
 .gallery-card img {
@@ -451,7 +507,7 @@ img {
 .image-strip {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 2rem;
 }
 
 .strip-card {
@@ -528,12 +584,12 @@ img {
   }
 
   .section-card {
-    margin: 1.1rem auto;
-    padding: 3.4rem 1rem;
+    margin: 1rem auto;
+    padding: 3rem 1rem;
   }
 
   .section-card + .section-card {
-    margin-top: 1.4rem;
+    margin-top: 1rem;
   }
 
   .countdown-grid {

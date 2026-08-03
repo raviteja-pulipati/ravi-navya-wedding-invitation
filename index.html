@@ -1,246 +1,206 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Elegant wedding invitation website for GitHub Pages"
-    />
-    <title>Ravi & Navya | Wedding Invitation</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="config.js"></script>
-  </head>
-  <body>
-    <main class="page-shell">
-      <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <p id="heroSubtitle" class="eyebrow">
-            You are warmly invited to celebrate
-          </p>
-          <h1 id="heroTitle">Ravi & Navya</h1>
-          <p id="heroDate" class="hero-date">
-            Friday • 03 July 2026 • Secunderabad
-          </p>
-          <p id="heroMessage" class="hero-subtext">
-            With hearts full of joy, we invite you to join us as we begin this
-            beautiful chapter together.
-          </p>
-          <a
-            class="hero-button"
-            href="#events"
-            onclick="
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Elegant wedding invitation website for GitHub Pages" />
+  <title>Ravi & Navya | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+</head>
+
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p id="heroSubtitle" class="eyebrow">
+          You are warmly invited to celebrate
+        </p>
+        <h1 id="heroTitle">Ravi & Navya</h1>
+        <p id="heroDate" class="hero-date">
+          Friday • 03 July 2026 • Secunderabad
+        </p>
+        <p id="heroMessage" class="hero-subtext">
+          With hearts full of joy, we invite you to join us as we begin this
+          beautiful chapter together.
+        </p>
+        <a class="hero-button" href="#events" onclick="
               event.preventDefault();
               document
                 .getElementById('events')
                 .scrollIntoView({ behavior: 'smooth' });
-            "
-            >View Celebration</a
-          >
-        </div>
-      </section>
+            ">View Celebration</a>
+      </div>
+    </section>
 
-      <section class="story section-card">
-        <p class="section-label">Our Story</p>
-        <h2>Two Paths, One Beautiful Destination</h2>
+    <section class="story section-card">
+      <p class="section-label">Our Story</p>
+      <h2>Two Paths, One Beautiful Destination</h2>
+      <div>
         <p>
           Different lives, shared dreams, and countless memories led us to this
-          day. What began as a simple connection became a lifelong promise, and
+          day.
+        </p>
+
+        <p>
+          What began as a simple connection became a lifelong promise, and
           now we are thrilled to celebrate it with the people we love most.
         </p>
+
         <p>
-          Your presence, blessings, and happiness mean the world to us as we
+          Your presence & blessings mean the world to us as we
           step into this new journey together.
         </p>
-      </section>
+      </div>
+    </section>
 
-      <section class="image-panel section-card">
-        <div class="image-card">
-          <img src="images/couple-1.jpg" alt="The couple smiling together" />
+    <section class="image-gallery section-card">
+      <p class="section-label">Moments We Cherish</p>
+      <h2>Some of our favorite memories</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <div class="gallery-image" id="gallery-image-1"></div>
         </div>
-        <div class="image-card image-card-text">
-          <p class="section-label">A Beautiful Beginning</p>
-          <h3>
-            Every moment with you became a memory we will cherish forever.
-          </h3>
+        <div class="gallery-card">
+          <div class="gallery-image" id="gallery-image-2"></div>
+        </div>
+        <div class="gallery-card">
+          <div class="gallery-image" id="gallery-image-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="events section-card">
+      <p class="section-label">The Celebration</p>
+      <h2>A Celebration of Love, Family & Togetherness</h2>
+
+      <div class="event-grid">
+        <article class="event-card">
+          <div class="event-icon">🌼</div>
+          <h3 id="haldiTitle">Haldhi</h3>
+          <p id="haldiDate" class="event-time">16 August 2026 • 9:00 AM</p>
+          <p id="haldiLocation">Secunderabad</p>
+          <p>
+            Morning filled with laughter, blessings, and vibrant traditions.
+          </p>
+          <a id="haldiMapLink" href="https://www.google.com/maps/search/?api=1&query=Secunderabad" target="_blank"
+            rel="noreferrer">View on map</a>
+        </article>
+
+        <article class="event-card">
+          <div class="event-icon">🪔</div>
+          <h3 id="oduguTitle">Odugu</h3>
+          <p id="oduguDate" class="event-time">19 August 2026 • 6:00 PM</p>
+          <p id="oduguLocation">Secunderabad</p>
+          <p>
+            A warm gathering of family and loved ones to celebrate our journey
+            together.
+          </p>
+          <a id="oduguMapLink" href="https://www.google.com/maps/search/?api=1&query=Secunderabad" target="_blank"
+            rel="noreferrer">View on map</a>
+        </article>
+
+        <article class="event-card">
+          <div class="event-icon">💍</div>
+          <h3 id="weddingTitle">Wedding</h3>
+          <p id="weddingDate" class="event-time">
+            23 August 2026 • Muhurtham 8:30 PM
+          </p>
+          <p id="weddingLocation">Secunderabad</p>
+          <p>
+            Under sacred vows and cherished traditions, our forever begins.
+          </p>
+          <a id="weddingMapLink" href="https://www.google.com/maps/search/?api=1&query=Secunderabad" target="_blank"
+            rel="noreferrer">View on map</a>
+        </article>
+
+        <article class="event-card">
+          <div class="event-icon">🎉</div>
+          <h3 id="receptionTitle">Reception</h3>
+          <p id="receptionDate" class="event-time">
+            25 August 2026 • 7:00 PM
+          </p>
+          <p id="receptionLocation">Vijayawada</p>
+          <p>
+            An evening of music, celebration, and warm memories with family
+            and friends.
+          </p>
+          <a id="receptionMapLink" href="https://www.google.com/maps/search/?api=1&query=Vijayawada" target="_blank"
+            rel="noreferrer">View on map</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="story section-card">
+      <p class="section-label">A Beautiful Beginning</p>
+      <h2>Every moment with you became a memory we will cherish forever.</h3>
+        <div>
+
           <p>
             From laughter-filled days to the quiet joy of being together, our
-            journey has always felt like home.
+            journey always felt like home.
           </p>
         </div>
-      </section>
+    </section>
 
-      <section id="events" class="events section-card">
-        <p class="section-label">The Celebration</p>
-        <h2>A Celebration of Love, Family & Togetherness</h2>
-
-        <div class="event-grid">
-          <article class="event-card">
-            <div class="event-icon">🌼</div>
-            <h3 id="haldiTitle">Haldhi</h3>
-            <p id="haldiDate" class="event-time">16 August 2026 • 9:00 AM</p>
-            <p id="haldiLocation">Secunderabad</p>
-            <p>
-              Morning filled with laughter, blessings, and vibrant traditions.
-            </p>
-            <a
-              id="haldiMapLink"
-              href="https://www.google.com/maps/search/?api=1&query=Secunderabad"
-              target="_blank"
-              rel="noreferrer"
-              >View on map</a
-            >
-          </article>
-
-          <article class="event-card">
-            <div class="event-icon">🪔</div>
-            <h3 id="oduguTitle">Odugu</h3>
-            <p id="oduguDate" class="event-time">19 August 2026 • 6:00 PM</p>
-            <p id="oduguLocation">Secunderabad</p>
-            <p>
-              A warm gathering of family and loved ones to celebrate our journey
-              together.
-            </p>
-            <a
-              id="oduguMapLink"
-              href="https://www.google.com/maps/search/?api=1&query=Secunderabad"
-              target="_blank"
-              rel="noreferrer"
-              >View on map</a
-            >
-          </article>
-
-          <article class="event-card">
-            <div class="event-icon">💍</div>
-            <h3 id="weddingTitle">Wedding</h3>
-            <p id="weddingDate" class="event-time">
-              23 August 2026 • Muhurtham 8:30 PM
-            </p>
-            <p id="weddingLocation">Secunderabad</p>
-            <p>
-              Under sacred vows and cherished traditions, our forever begins.
-            </p>
-            <a
-              id="weddingMapLink"
-              href="https://www.google.com/maps/search/?api=1&query=Secunderabad"
-              target="_blank"
-              rel="noreferrer"
-              >View on map</a
-            >
-          </article>
-
-          <article class="event-card">
-            <div class="event-icon">🎉</div>
-            <h3 id="receptionTitle">Reception</h3>
-            <p id="receptionDate" class="event-time">
-              25 August 2026 • 7:00 PM
-            </p>
-            <p id="receptionLocation">Vijayawada</p>
-            <p>
-              An evening of music, celebration, and warm memories with family
-              and friends.
-            </p>
-            <a
-              id="receptionMapLink"
-              href="https://www.google.com/maps/search/?api=1&query=Vijayawada"
-              target="_blank"
-              rel="noreferrer"
-              >View on map</a
-            >
-          </article>
+    <section class="image-gallery section-card">
+      <div class="image-gallery-grid" style="margin-top: 4rem;">
+        <div class="image-gallery-card">
+          <div class="image-gallery-image" id="image-gallery-image-1"></div>
         </div>
-      </section>
+        <div class="image-gallery-card">
+          <div class="image-gallery-image" id="image-gallery-image-2"></div>
+        </div>
+        <div class="image-gallery-card">
+          <div class="image-gallery-image" id="image-gallery-image-3"></div>
+        </div>
+        <div class="image-gallery-card">
+          <div class="image-gallery-image" id="image-gallery-image-4"></div>
+        </div>
+      </div>
 
-      <section class="image-panel section-card reverse">
-        <div class="image-card">
-          <img src="images/couple-2.jpg" alt="A joyful couple portrait" />
-        </div>
-        <div class="image-card image-card-text">
-          <p class="section-label">With Love</p>
-          <h3>
-            We cannot wait to celebrate this special day with everyone who means
-            so much to us.
-          </h3>
-          <p>Your presence will make our joy even more magical.</p>
-        </div>
-      </section>
+    </section>
 
-      <section class="image-gallery section-card">
-        <p class="section-label">Moments We Cherish</p>
-        <h2>Some of our favorite memories</h2>
-        <div class="gallery-grid">
-          <div class="gallery-card">
-            <img src="images/couple-3.jpg" alt="A cherished couple moment" />
-          </div>
-          <div class="gallery-card">
-            <img src="images/couple-1.jpg" alt="A candid couple memory" />
-          </div>
-          <div class="gallery-card">
-            <img src="images/couple-2.jpg" alt="A warm couple smile" />
-          </div>
-        </div>
-      </section>
+    <!-- <section class="image-strip section-card">
+      <div class="strip-card">
+        <img src="images/couple-1.jpg" alt="A lovely couple memory" />
+      </div>
+      <div class="strip-card">
+        <img src="images/couple-2.jpg" alt="Another beautiful couple moment" />
+      </div>
+    </section> -->
 
-      <section class="image-banner section-card">
-        <div class="image-banner-content">
-          <p class="section-label">Our Journey</p>
-          <h2>
-            Every chapter brought us closer, and this one is our favorite.
-          </h2>
-          <p>
-            We are grateful for the love, laughter, and memories that brought us
-            here.
-          </p>
+    <section class="countdown section-card">
+      <p class="section-label">Live Countdown</p>
+      <h2 id="countdownHeading">The Big Day is Almost Here</h2>
+      <div class="countdown-grid" aria-label="Wedding countdown">
+        <div class="time-box">
+          <span id="days">00</span><small>Days</small>
         </div>
-      </section>
+        <div class="time-box">
+          <span id="hours">00</span><small>Hours</small>
+        </div>
+        <div class="time-box">
+          <span id="minutes">00</span><small>Minutes</small>
+        </div>
+        <div class="time-box">
+          <span id="seconds">00</span><small>Seconds</small>
+        </div>
+      </div>
+      <a id="livestreamLink" class="secondary-button" href="https://www.youtube.com/" target="_blank"
+        rel="noreferrer">Watch Livestream</a>
+    </section>
+  </main>
 
-      <section class="image-strip section-card">
-        <div class="strip-card">
-          <img src="images/couple-1.jpg" alt="A lovely couple memory" />
-        </div>
-        <div class="strip-card">
-          <img
-            src="images/couple-2.jpg"
-            alt="Another beautiful couple moment"
-          />
-        </div>
-      </section>
+  <script src="script.js"></script>
+</body>
 
-      <section class="countdown section-card">
-        <p class="section-label">Live Countdown</p>
-        <h2 id="countdownHeading">The Big Day is Almost Here</h2>
-        <div class="countdown-grid" aria-label="Wedding countdown">
-          <div class="time-box">
-            <span id="days">00</span><small>Days</small>
-          </div>
-          <div class="time-box">
-            <span id="hours">00</span><small>Hours</small>
-          </div>
-          <div class="time-box">
-            <span id="minutes">00</span><small>Minutes</small>
-          </div>
-          <div class="time-box">
-            <span id="seconds">00</span><small>Seconds</small>
-          </div>
-        </div>
-        <a
-          id="livestreamLink"
-          class="secondary-button"
-          href="https://www.youtube.com/"
-          target="_blank"
-          rel="noreferrer"
-          >Watch Livestream</a
-        >
-      </section>
-    </main>
-
-    <script src="script.js"></script>
-  </body>
 </html>
