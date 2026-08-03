@@ -394,9 +394,16 @@ img {
 }
 
 .event-card a {
-  color: var(--accent-2);
+  padding: 0.5rem 1rem;
+  color: white;
+  border-radius: 0.5rem;
+  background-color: var(--accent-2);
   text-decoration: none;
   font-weight: 600;
+}
+
+.event-card a:hover {
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .image-panel {
