@@ -4,7 +4,7 @@ window.invitationConfig = {
   heroSubtitle: "You are warmly invited to celebrate",
   heroMessage:
     "With hearts full of joy, we invite you to join us as we begin this beautiful chapter together.",
-  heroDateLabel: "Monday • 23 August 2026 • Achampet",
+  heroDateLabel: "Sunday • 23 August 2026 • Achampet",
   countdownHeading: "The Big Day is Almost Here",
   eventDate: "2026-08-23T20:30",
   location: "Achampet",
